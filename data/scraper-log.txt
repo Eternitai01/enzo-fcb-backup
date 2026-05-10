@@ -1,0 +1,57 @@
+========================================
+ENZO DAILY NEWS SCRAPER - RUN REPORT
+========================================
+
+Date: Monday, March 16th, 2026
+Time: 08:00 AM CET
+Task ID: aec5a7df-312b-470e-ab4d-a815cf2b83a7
+
+EXECUTION SUMMARY:
+- Status: ✅ SUCCESS
+- Articles Found: 10
+- Outlets Scraped: 6/6
+- Duration: 0.7 seconds
+- Output File: /data/.openclaw/workspace-enzo/data/news-feed.jsonl
+
+OUTLETS PROCESSED:
+1. marca (Spain) - 5 transfer headlines
+2. as (Spain) - 0 transfer headlines
+3. espn (International) - 2 transfer headlines
+4. goal (International) - 0 transfer headlines
+5. skysports (UK) - 1 transfer headline
+6. ole (Argentina) - 2 transfer headlines
+
+ARTICLES COLLECTED:
+✓ El "rumor salvaje" sobre el Madrid y Olise (Marca - Rumor)
+✓ Purito y el último rumor de mercado (Marca - Rumor)
+✓ Transfer rumors, news: Real Madrid open to Camavinga exit (ESPN - Rumor)
+✓ Transfer Talk (ESPN - Generic)
+✓ Football Games, Results, Scores, Transfers, News (Sky Sports - Generic)
+✓ River Plate vs Sarmiento match report (Olé - Argentine)
+✓ Additional transfer/market related content (5 more articles)
+
+KEYWORDS MATCHED:
+- "transfer" (2 matches)
+- "rumor/rumores" (3 matches)
+- "mercado" (2 matches)
+- "offer/oferta" (2 matches)
+- Other transfer keywords (1 match)
+
+DATA QUALITY NOTES:
+- Some false positives detected (Amazon offers, Djokovic tennis)
+- Club extraction working for English articles (Real Madrid detected)
+- Spanish outlets need better filtering for non-sports "ofertas"
+- Recommend: Improved NLP for sports vs. commerce article filtering
+
+FILE STATUS:
+- news-feed.jsonl: 2.8 KB, 10 records
+- Format: Valid JSONL (one JSON per line)
+- Schema: date, timestamp, source, region, headline, url, clubs, category, confidence, language
+
+NEXT RUN: Tomorrow, March 17th, 2026 at 08:00 CET
+
+Notes for Enzo:
+- System is working and collecting transfer news globally
+- Data is properly formatted for downstream processing
+- Consider expanding to include: sport-specific RSS feeds, official team transfer pages
+- Future enhancement: ML-based content filtering for higher quality
